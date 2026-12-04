@@ -1,0 +1,63 @@
+@import url('https://fonts.googleapis.com/css2?family=Anton&family=Archivo+Black&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+:root{
+    --main-color: #1B365D;
+    --secundary-color: #005A9C;
+    --third-color: #60C1E5;
+    --fourth-color: #A0E0EF;
+    --white: #ffffffff;
+    --black: #000000;
+
+}
+*,*::before, *::after{
+    box-sizing: border-box;
+    margin:0;
+    padding: 0;
+}
+body{
+    font-family: "Poppins", sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+}
+ul{
+    list-style: none;
+}
+a{
+    text-decoration: none;
+}
+.navbar{
+    background-color: var(--fourth-color);
+    color: var(--white);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    padding: 12px 18px;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+.navbar-list{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 4px 8px;
+}
+.nav-link{
+    color: var(--main-color);              /*color del menu*/
+    font-size: 18px;                  /*tamano de la letra*/              
+    text-transform: uppercase;        /*coloca todo el texto en mayuscula*/    
+}
+.nav-link:hover{
+    color:var(--white)
+}
+@media (min-width: 768px){
+    .navbar{
+        flex-direction: row;
+        justify-content: space-between;
+        padding: 12px 40px;
+    }
+}
+.logo-header{
+    width: 200px;
+}
+    
