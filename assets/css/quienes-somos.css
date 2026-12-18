@@ -1,0 +1,19 @@
+/*QUIENES SOMOS*/
+.quienes-somos{
+    display:grid;
+    grid-template-columns: 1fr 1fr;
+}
+.p-40{
+    padding: 40px;
+}
+h2{
+    font-size: 36px;
+    font-weight: 800;
+}
+.text-lightblue{
+    color: var(--third-color);
+}
+.landing{
+    color: aqua;
+}
+

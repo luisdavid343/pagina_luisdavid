@@ -1,0 +1,41 @@
+.navbar{                                   /*REVISAR ESTOOO*/
+    background-color: var(--fourth-color);
+    color: var(--white);  
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1px;
+    padding: 1px 1px;
+    position: sticky;
+    top: 0;
+    z-index: 5;
+}
+.navbar-list{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 2px 4px;
+}
+.nav-link{
+    color: var(--main-color);              /*color del menu*/
+    font-size: 18px;                  /*tamano de la letra*/              
+    text-transform: uppercase;        /*coloca todo el texto en mayuscula*/    
+}
+.nav-link:hover{
+    color:var(--white)
+}
+@media (min-width: 768px){
+    .navbar{
+        flex-direction: row;
+        justify-content: space-between;
+        padding: 12px 40px;
+    }
+}
+.logo-header{
+    width: 100px;
+}
+.img-responsive{
+    width: 400px;
+    height: auto;
+}
+
